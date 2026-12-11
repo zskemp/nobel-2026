@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A Little Nobel | Presenter answers &amp; myth</title>
+  <style>
+    :root { color-scheme: light; font-family: "Segoe UI", Arial, sans-serif; color: #292b28; background: #eeece5; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px; }
+    .toolbar { max-width: 8.5in; margin: 0 auto 18px; display: flex; align-items: center; justify-content: space-between; gap: 16px; font-size: 13px; }
+    button { font: inherit; background: #292b28; color: #fff; padding: 10px 16px; border: 0; border-radius: 6px; cursor: pointer; }
+    button:focus-visible, a:focus-visible { outline: 3px solid #45658d; outline-offset: 4px; }
+    .sheet { width: 8.5in; max-width: 100%; margin: auto; padding: .45in; background: #fffefa; box-shadow: 0 5px 35px #292b2814; font-size: 10pt; line-height: 1.2; }
+    .sheet + .sheet { margin-top: 24px; }
+    header { border-top: 3px solid #b48b30; padding-top: 12px; margin-bottom: 12px; }
+    .eyebrow { margin: 0 0 6px; font-size: 8pt; font-weight: 700; letter-spacing: 1.6px; text-transform: uppercase; color: #7d632b; }
+    h1 { font-family: Georgia, serif; font-size: 25pt; line-height: 1; font-weight: 400; letter-spacing: -.8px; margin: 0 0 8px; }
+    header p { margin: 0; font-size: 9pt; color: #55594f; }
+    section { display: grid; grid-template-columns: 1.16in 1fr; gap: 15px; padding: 8px 0; border-top: 1px solid #deddd1; break-inside: avoid; }
+    .category { border-left: 3px solid var(--accent); padding-left: 10px; }
+    h2 { font-family: Georgia, serif; font-size: 15pt; line-height: 1.1; font-weight: 400; margin: 0 0 7px; color: var(--accent); }
+    h2 a { color: inherit; text-decoration: none; }
+    .names { margin: 0; font-size: 8.5pt; line-height: 1.4; color: #55594f; }
+    ol { padding: 0 0 0 17px; margin: 0; }
+    li { margin-bottom: 2px; padding-left: 2px; }
+    li::marker { color: var(--accent); font-weight: 700; }
+    strong { font-weight: 700; }
+    .reveal { margin: 7px 0 0; padding: 6px 8px; background: var(--tint); border-radius: 4px; font-size: 9.5pt; }
+    .precision { margin: 5px 0 0; color: #55594f; font-size: 8.5pt; }
+    footer { border-top: 1px solid #deddd1; margin-top: 2px; padding-top: 8px; font-size: 8pt; color: #66695f; }
+    .myth-sheet { --accent: #a34d4d; --tint: #f4e3df; }
+    .myth-sheet .tale p { font-family: Georgia, "Times New Roman", serif; font-size: 10.5pt; line-height: 1.35; margin: 0 0 9px; }
+    .myth-sheet .tale p:last-child { margin-bottom: 0; }
+    .myth-sheet footer { margin-top: 12px; line-height: 1.35; }
+    .myth-sheet footer a { color: inherit; text-underline-offset: 2px; }
+    @media (max-width: 600px) {
+      body { padding: 12px; }
+      .sheet { padding: 20px; }
+      section { grid-template-columns: 1fr; gap: 9px; }
+      .names { display: inline; }
+      h1 { font-size: 23pt; }
+      .toolbar { flex-wrap: wrap; }
+    }
+    @page { size: portrait; margin: .45in; }
+    @media print {
+      :root { background: white; }
+      body { padding: 0; }
+      .toolbar { display: none; }
+      .sheet { width: auto; max-width: none; padding: 0; margin: 0; box-shadow: none; background: white; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .sheet + .sheet { break-before: page; margin-top: 0; }
+      section { grid-template-columns: 1.16in 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <span>One sheet, two sides &middot; Letter or A4 &middot; duplex, flip on long edge &middot; 100%, headers/footers off</span>
+    <button type="button" onclick="window.print()">Print / save PDF</button>
+  </div>
+  <main>
+  <article class="sheet front-sheet" aria-label="Front: answers to the five discovery games">
+    <header>
+      <p class="eyebrow">A little Nobel. &middot; The 2026 discovery game</p>
+      <h1>The presenter's little cheat sheet.</h1>
+      <p>Reveal one hint, pause, then guide toward the answers below. Accept everyday language, not just scientific terms.</p>
+    </header>
+
+    <section style="--accent:#45658d;--tint:#e5ecf6" aria-labelledby="physics">
+      <div class="category">
+        <h2 id="physics"><a href="./index.html#physics/clues/0">01 Physics</a></h2>
+        <p class="names">Francis Halzen</p>
+      </div>
+      <div>
+        <ol>
+          <li><strong>Catch a tiny flash:</strong> Use several light sensors; compare flash timings to reconstruct the path.</li>
+          <li><strong>Go much bigger:</strong> Use Antarctica's vast natural ice. More ice means more interactions.</li>
+          <li><strong>Hide from the noise:</strong> Bury sensors deep in ice to block many atmospheric charged particles.</li>
+        </ol>
+        <p class="reveal"><strong>Reveal:</strong> IceCube: 5,160 sensors in a cubic kilometre of South Pole ice, about 1.5-2.5 km deep.</p>
+        <p class="precision">The secondary charged particle emits the light. Atmospheric neutrinos remain; analysis separates the cosmic population.</p>
+      </div>
+    </section>
+
+    <section style="--accent:#79629b;--tint:#ede7f4" aria-labelledby="economics">
+      <div class="category">
+        <h2 id="economics"><a href="./index.html#economics/clues/0">02 Economics</a></h2>
+        <p class="names">Robert E. Hall<br>Michael Woodford</p>
+      </div>
+      <div>
+        <ol>
+          <li><strong>Brake or accelerator?</strong> Lower rates support demand slumps; higher rates cool overheating.</li>
+          <li><strong>Look beyond today:</strong> Factories need long-term plans. Expected future borrowing costs matter.</li>
+          <li><strong>Make the path clear:</strong> A credible, conditional policy path can change spending before rates move.</li>
+        </ol>
+        <p class="reveal"><strong>Reveal:</strong> Hall: forward-looking consumption. Woodford: link expectations, sticky prices and rate policy to soften economic swings.</p>
+        <p class="precision">Communication is part of the story, not the whole prize. Rate cuts cannot solve every supply shock.</p>
+      </div>
+    </section>
+
+    <section style="--accent:#a35462;--tint:#f5e5e7" aria-labelledby="chemistry">
+      <div class="category">
+        <h2 id="chemistry"><a href="./index.html#chemistry/clues/0">03 Chemistry</a></h2>
+        <p class="names">Henri B. Kagan<br>Kenso Soai</p>
+      </div>
+      <div>
+        <ol>
+          <li><strong>Helpers team up:</strong> Inactive R-L pairs sideline equal amounts, amplifying the remaining bias.</li>
+          <li><strong>Sideline the opposites:</strong> Four R-L pairs use four of each, leaving two active R helpers.</li>
+          <li><strong>Let the product help:</strong> Product helps make its own hand; nonlinear amplification grows the bias.</li>
+        </ol>
+        <p class="reveal"><strong>Reveal:</strong> Kagan: nonlinear selectivity. Soai: asymmetric autocatalysis. A tiny bias can become nearly one-handed product.</p>
+        <p class="precision">Why care? Selective manufacture of medicines and other chemicals. Pairing is a toy model, not a universal recipe.</p>
+      </div>
+    </section>
+
+    <section style="--accent:#a46635;--tint:#f5eadc" aria-labelledby="peace">
+      <div class="category">
+        <h2 id="peace"><a href="./index.html#peace/clues/0">04 Peace</a></h2>
+        <p class="names">Navi Pillay</p>
+      </div>
+      <div>
+        <ol>
+          <li><strong>Beyond the border:</strong> An independent international court, if it has jurisdiction over the case.</li>
+          <li><strong>Follow the evidence:</strong> Corroborated testimony, authenticated orders and links to responsibility.</li>
+          <li><strong>Recognise the harm:</strong> Recognition acknowledges victims and lets courts address overlooked abuses.</li>
+        </ol>
+        <p class="reveal"><strong>Reveal:</strong> Pillay strengthened international accountability, including recognition of sexual violence as potential genocide.</p>
+        <p class="precision">Supply the legal facts. Genocide requires specific intent and other elements. Rank isn't guilt; fair trials and enforcement matter.</p>
+      </div>
+    </section>
+
+    <section style="--accent:#4b765d;--tint:#e4eee2" aria-labelledby="medicine">
+      <div class="category">
+        <h2 id="medicine"><a href="./index.html#medicine/clues/0">05 Medicine</a></h2>
+        <p class="names">Karl Deisseroth<br>Peter Hegemann<br>Georg Nagel</p>
+      </div>
+      <div>
+        <ol>
+          <li><strong>Sunshine to current:</strong> A membrane gate could let charged ions through.</li>
+          <li><strong>A light-operated gate:</strong> Test the protein in another cell; the whole alga may be unnecessary.</li>
+          <li><strong>Borrow the recipe:</strong> Neurons! Give them the gene for the light-sensitive protein.</li>
+          <li><strong>Pick your cells:</strong> Only chosen neurons make the protein; light then activates that population.</li>
+        </ol>
+        <p class="reveal"><strong>Reveal:</strong> Optogenetics: an algal light-gated channel becomes a precise switch for selected neurons.</p>
+        <p class="precision">Hegemann + Nagel: channel. Deisseroth and collaborators: neuronal control. Activation tests sufficiency, not necessity.</p>
+      </div>
+    </section>
+
+    <footer><strong>If the room stalls:</strong> "What could we measure?" &middot; "Could we use that somewhere else?" &middot; "What changes if we scale it up?"</footer>
+  </article>
+
+  <article class="sheet myth-sheet" aria-label="Back: the ancient myth of Heracles and the cattle of Geryon">
+    <header>
+      <p class="eyebrow">The tenth labour of Heracles</p>
+      <h1>The cattle of Geryon.</h1>
+      <p>A condensed telling of the ancient myth, to be read aloud.</p>
+    </header>
+
+    <div class="tale">
+      <p>Listen now to the tale of a journey beyond the western lands, where the great river Oceanus encircled the world. There lay the island of Erytheia, home of Geryon, son of Chrysaor and Callirrhoe. He had the bodies of three men joined together at the waist, and he possessed a herd of red cattle. Eurytion tended them; Orthrus, a hound with two heads, kept watch.</p>
+
+      <p>King Eurystheus commanded Heracles to bring him those cattle. This was the tenth labour laid upon the hero: to reach that distant island, take its guarded herd, and drive it home. Heracles journeyed through Europe and into Libya, overcoming wild beasts along his way. At the boundary of the two lands he raised two pillars, one opposite the other, to mark how far he had travelled.</p>
+
+      <p>But the Sun beat fiercely upon him. Heracles, angered by the heat, drew his bow and aimed at Helios himself. The Sun god marvelled at such boldness. Instead of striking the mortal down, he gave him a golden cup in which to cross Oceanus. Thus the hero sailed beyond the mainland in the vessel of the Sun, and came at last to Erytheia.</p>
+
+      <p>There he made his camp. Orthrus discovered the stranger and rushed at him, but Heracles struck the hound with his club and killed it. Eurytion came to help his dog, and he too fell to Heracles. Another herdsman, Menoetes, who was tending the cattle of Hades nearby, carried the news to Geryon.</p>
+
+      <p>Geryon came upon Heracles beside the river Anthemus as the hero was driving the red cattle away. They joined battle, and Heracles shot Geryon dead with an arrow. Then he loaded the herd into the golden cup and sailed back across Oceanus. At Tartessus he returned the vessel to Helios. The island was behind him, but his labour was not yet done.</p>
+
+      <p>Through the lands of men he drove the cattle. In Liguria, two sons of Poseidon tried to take the herd from him; Heracles killed them and went on. Farther along, at Rhegium, a bull broke away and plunged into the sea. It swam to Sicily, where King Eryx mingled it with his own cattle. Heracles left the rest of the herd in the keeping of Hephaestus and followed the runaway.</p>
+
+      <p>Eryx would not surrender the bull unless Heracles defeated him in wrestling. Three times Heracles overcame him, and in the struggle the king was killed. Heracles recovered the bull, brought it back to the herd, and resumed his journey toward the Ionian Sea.</p>
+
+      <p>Now Hera sent a gadfly against the cattle. Stung into frenzy, they scattered toward the mountains of Thrace. Once more the hero had to pursue what he had already won. Some cattle he caught and drove toward the Hellespont; others remained wild ever afterward. With great difficulty he gathered his herd. Blaming the river Strymon for his troubles, he filled it with rocks, so that ships could no longer sail along it.</p>
+
+      <p>At last Heracles brought the cattle to Eurystheus. The king received them and sacrificed them to Hera, the very goddess who had scattered them upon the road. So ended the tenth labour: a voyage in the Sun's golden cup, the fall of Geryon, and a long homeward journey behind a herd of red cattle.</p>
+    </div>
+    <footer>Freely retold and condensed from <a href="https://www.theoi.com/Text/Apollodorus2.html">Pseudo-Apollodorus, <cite>Library</cite> 2.5.10</a>. Ancient versions differ; this telling follows that account.</footer>
+  </article>
+  </main>
+</body>
+</html>
